@@ -8,5 +8,6 @@ int sum(){
 int main(){
     int sum_sol = sum();
     cout<<sum_sol;
+    cout<<"hello";
     return 0;
 }
